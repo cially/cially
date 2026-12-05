@@ -90,7 +90,7 @@ overrides:
   postcss: ^8.5.34
   qs: ^6.17.1
   ws: ^8.23.1
-  undici: ^6.29.2
+  undici: ^8.14.1
   sharp: ^0.35.6
   shell-quote: ^1.12.0
 
