@@ -53,8 +53,8 @@ catalogs:
       specifier: ^10.1.0
       version: 10.1.0
     cron:
-      specifier: ^4.4.2
-      version: 4.4.2
+      specifier: ^5.0.1
+      version: 5.0.1
     discord-api-types:
       specifier: 0.38.64
       version: 0.38.64
@@ -210,7 +210,7 @@ importers:
         version: 1.4.0
       cron:
         specifier: 'catalog:'
-        version: 4.4.2
+        version: 5.0.1
       discord-api-types:
         specifier: 'catalog:'
         version: 0.38.64
@@ -2077,8 +2077,8 @@ packages:
   '@types/http-errors@2.0.5':
     resolution: {integrity: sha512-r8Tayk8HJnX0FztbZN7oVqGccWgw98T/0neJphO91KkmOzug1KkofZURD4UaD5uH8AqcFLfdPErnBod0u71/qg==}
 
-  '@types/luxon@3.7.1':
-    resolution: {integrity: sha512-H3iskjFIAn5SlJU7OuxUmTEpebK6TKB8rxZShDslBMZJ5u9S//KM1sbdAisiSrqwLQncVjnpi2OK2J51h+4lsg==}
+  '@types/luxon@3.7.6':
+    resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
@@ -2339,8 +2339,8 @@ packages:
     resolution: {integrity: sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==}
     engines: {node: '>= 0.6'}
 
-  cron@4.4.2:
-    resolution: {integrity: sha512-sXlg/D5CdX7M4q3isDCbBD3XCHXExr3yBFwfZ1xaSe/IUVd3DmsnVzeSRjLlJeohbK+j4UtdKmY9k735RMl5XQ==}
+  cron@5.0.1:
+    resolution: {integrity: sha512-egn1Nv5+iyg513+12gPIWUTBN2iuB22P2kBDIWWKui4fQseWUnqHTFvy2sndT5eXqtMgwmh9QHS/1jkojnlIwA==}
     engines: {node: '>=18.x'}
 
   csstype@3.2.3:
@@ -5409,7 +5409,7 @@ snapshots:
 
   '@types/http-errors@2.0.5': {}
 
-  '@types/luxon@3.7.1': {}
+  '@types/luxon@3.7.6': {}
 
   '@types/mdast@4.0.4':
     dependencies:
@@ -5637,9 +5637,9 @@ snapshots:
 
   cookie@0.7.2: {}
 
-  cron@4.4.2:
+  cron@5.0.1:
     dependencies:
-      '@types/luxon': 3.7.1
+      '@types/luxon': 3.7.6
       luxon: 3.7.2
 
   csstype@3.2.3: {}

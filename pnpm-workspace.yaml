@@ -23,7 +23,7 @@ catalog:
   clsx: ^2.1.1
   colors: ^1.4.0
   concurrently: ^10.1.0
-  cron: ^4.4.2
+  cron: ^5.0.1
   discord-api-types: 0.38.64
   discord.js: ^14.28.0
   dotenv: ^17.4.2
