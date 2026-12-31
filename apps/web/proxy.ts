@@ -1,6 +1,7 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 import PocketBase from "pocketbase";
+import { isSecureRequest } from "@/lib/cookies";
 
 // paths that do NOT require authentication
 const PUBLIC_PATHS = ["/login", "/register", "/logo-webp.webp"];
@@ -58,7 +59,7 @@ export async function proxy(request: NextRequest) {
         if (request.cookies.get("guest")?.value !== String(isGuest)) {
           response.cookies.set("guest", String(isGuest), {
             path: "/",
-            secure: process.env.NODE_ENV === "production",
+            secure: isSecureRequest(request),
             sameSite: "lax",
           });
         }
