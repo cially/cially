@@ -1,4 +1,5 @@
 import PocketBase from "pocketbase";
+import { isSecureRequest } from "@/lib/cookies";
 
 const pb_url = process.env.POCKETBASE_URL;
 
@@ -10,7 +11,10 @@ export async function POST(request: Request) {
     const pb = new PocketBase(pb_url);
     const authData = await pb.collection("users").authWithPassword(email, password);
 
-    const cookieStr = pb.authStore.exportToCookie({ httpOnly: false });
+    const cookieStr = pb.authStore.exportToCookie({
+      httpOnly: false,
+      secure: isSecureRequest(request),
+    });
 
     return new Response(JSON.stringify({ token: pb.authStore.token }), {
       status: 200,
